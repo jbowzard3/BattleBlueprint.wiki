@@ -76,7 +76,7 @@ When technically compared to the initial design specifications, most categories 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
 
 # Conclusion
-
+As far as the design specs, the drone project met most of the constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels.
 
 # Future Work
 As one of the original objectives was a 3D rendering of the surroundings, the next step will be converting the data that the lidar picks into a 3D rendering. Moreover, since the mapping, in this case, is mostly a live rendering of the surroundings, it will be better to get the cartographer to take those renderings and form a map that pieces them together.
