@@ -13,10 +13,10 @@
 
 # Introduction
 
-Introducing the "BattleBlueprint": a navigation device for high stakes law enforcement missions.​
+Introducing the "BattleBlueprint": a navigation device for high-stakes law enforcement missions.​
 
 ​
-It features a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
+It features a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
 
 # Objective
 
@@ -40,24 +40,24 @@ Atop the drone chassis itself rests a webcam transmitting real-time footage, a p
 
 The BattleBlueprint can be broken down into three primary subsystems: software, mechanical, and electrical. ​
 
-Mechanical: All individual hardware components mentioned above were modularized and tested independently prior to full system assembly.​
+Mechanical: All individual hardware components mentioned above were modularized and tested independently before full system assembly.​
 
 
-The main focus when testing this sub-system was maintaining balance during flight. Flight test progressed incrementally, adding an additional component after each successful navigation to the overall mounted structure to easily diagnose the bottleneck.​
+The main focus when testing this sub-system was maintaining balance during flight. The Flight test progressed incrementally, adding components after each successful navigation to the overall mounted structure to easily diagnose the bottleneck.​
 
 Electrical: The system's electronics are critical to the control and operation of the BattleBlueprint and ensuring long-range data communication. They consist of a power PCB to regulate the supply voltages for digital electronics and an embedded microcontroller (MCU), Raspberry Pi 3, to interface with the LIDAR sensor.​
 
 
-The software installed on the Raspberry Pi will be displayed the via ssh on a local machine for ease of monitoring. This parallels to the highlighted use case since law enforcement would want to observe surroundings virtually.​
+The software installed on the Raspberry Pi will be displayed via SSH on a local machine for ease of monitoring. This parallels the highlighted use case since law enforcement would want to observe surroundings virtually.​
 
 Software:  This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​
 
-One of the primary libraries for data visualization is RViz, which when paired with implementation specific configuration files produced fluid, real-time depictions of the BattleBlueprint's surroundings. By utilizing ssh capabilities, there is no need for data transmission from the drone mounted Raspberry Pi as the cartographer software can be accessed locally on a laptop terminal. ​
+One of the primary libraries for data visualization is RViz, which when paired with implementation-specific configuration files produced fluid, real-time depictions of the BattleBlueprint's surroundings. By utilizing SSH capabilities, there is no need for data transmission from the drone-mounted Raspberry Pi as the cartographer software can be accessed locally on a laptop terminal. ​
 
 The on-drone system (Raspberry Pi and RPLidar) requires explicitly defining the master and slave device so that the measurement data is processed correctly. Without this instantiation, the ROS on the Pi would not know the larger scope relationship and an error would be thrown upon RViz launch.​
 
 # Results
-After concluding the build phase, each sub-system was tested individually prior to full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below are two screenshots of a trial run within a dorm room:​
+After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below are two screenshots of a trial run within a dorm room:​
 
 
 
@@ -66,7 +66,7 @@ After concluding the build phase, each sub-system was tested individually prior 
 
 
 
-Isolated electrical sub-system testing yielded promising results. The custom PCB successfully connected to the battery and accurately  regulated the 22V to 5V for the Raspberry Pi. The 3D printed mechanical housing for the on-drone components was also verified along with stationary balance tests. As mentioned in the methodology, flight testing was conducted gradually by slowly adding hardware to the drone's load. Eventually, the maximum capacity was reached, and in-air control was maintained for over five minutes.​
+Isolated electrical sub-system testing yielded promising results. The custom PCB successfully connected to the battery and accurately regulated the 22V to 5V for the Raspberry Pi. The 3D-printed mechanical housing for the on-drone components was also verified along with stationary balance tests. As mentioned in the methodology, flight testing was conducted gradually by slowly adding hardware to the drone's load. Eventually, the maximum capacity was reached, and in-air control was maintained for over five minutes.​
 
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
