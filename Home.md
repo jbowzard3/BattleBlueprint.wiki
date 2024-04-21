@@ -83,6 +83,6 @@ As one of the original objectives was a 3D rendering of the surroundings, the ne
 
 # References
 
-https://google-cartographer ros.readthedocs.io/en/latest/compilation.html
+https://google-cartographer-ros.readthedocs.io/en/latest/index.html
 
  https://medium.com/robotics-weekends/2d-mapping-using-google-cartographer-and-rplidar-with-raspberry-pi-a94ce11e44c5
