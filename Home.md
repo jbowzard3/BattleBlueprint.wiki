@@ -71,15 +71,15 @@ Isolated electrical sub-system testing yielded promising results. The custom PCB
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
 
-When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built in noise suppression could be a viable avenue to pursue.​
+When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
 
-In efforts to provide substantial supporting evidence towards the outlined use-cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
+In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
 
 # Conclusion
 
 
 # Future Work
-
+As one of the original objectives was a 3D rendering of the surroundings, the next step will be converting the data that the lidar picks into a 3D rendering. Moreover, since the mapping, in this case, is mostly a live rendering of the surroundings, it will be better to get the cartographer to take those renderings and form a map that pieces them together.
 
 # References
 
