@@ -1,5 +1,5 @@
-Welcome to the BattleBlueprint wiki!
-**Team Members: John Bowzard, Bobby Pesch, Mason King, Samuka Jabateh, Aftan Bhai, Alexander Blackburn
+# Welcome to the BattleBlueprint wiki!
+**Team Members: John Bowzard, Bobby Pesch, Mason King, Samuka Jabateh, Aftan Bhai, Alexander Blackburn**
 
 # Table of Contents
   * [Introduction](#introduction)
