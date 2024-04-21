@@ -8,6 +8,7 @@
   * [Methods](#methods)
   * [Results](#results)
   * [Conclusion](#conclusion)
+  * [Future Work](#future-work)
   * [References](#references)
 
 # Introduction
