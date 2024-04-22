@@ -7,8 +7,7 @@
   * [Materials](#materials)
   * [Methods](#methods)
   * [Results](#results)
-  * [Conclusion](#conclusion)
-  * [Future Work](#future-work)
+  * [Conclusion and Future Work](#conclusion-future-work)
   * [References](#references)
   * [Code Appendix](#code-appendix)
 
@@ -123,17 +122,19 @@ In efforts to provide substantial supporting evidence towards the outlined use c
 
 The full project walkthrough and demo video can be found at: [BattleBlueprint Demo](https://youtu.be/7OjaVzg-PlE?si=PS0C8QM36QA08Xyo)
 
-# Conclusion
+# Conclusion and Future Work
 
 The LIDAR can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
 
-Regarding the design specs, the drone project met most constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
+Regarding the design specs, the drone project met most constraints except for low sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels.
 
-Regarding the software, there was an inability to convert the 2D rendering into a 3D one. Due to time constraints and inexperience with the robotic operating system, there was no 3D mapping especially when given a 2D lidar. Moreover, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the lidar sees in 360 degrees and up to 12 meters. When the lidar goes past that 12 meters, the laptop displays the new surroundings while forgetting the previous
+Regarding the software, there was an inability to convert the 2D rendering into a 3D depiction. Due to time constraints and inexperience with the robotic operating system, implementing a 3D visual from a bi-directional LIDAR was unattainable. Moving forward, either a dedicated tri-dimensional software or a combination of an IMU with more complicated SLAM libraries must be used. Additionally, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the LIDAR "sees" in 360 degrees and up to 12 meters. When the field of view surpasses that 12 meters, the laptop displays the new surroundings while forgetting the previous. An example of a possible 3D visual is seen below:
 
-# Future Work
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/22_50.jpg)
 
-As one of the original objectives was a 3D rendering of the surroundings, the next step will be converting the data that the lidar picks into a 3D rendering. Moreover, since the mapping, in this case, is mostly a live rendering of the surroundings, it will be better to get the cartographer to take those renderings and form a map that pieces them together.
+Additionally, creating a modular LIDAR system that could be attached to other devices, not just a drone is within reach. The designed mounting frame that holds all hardware components for the BattleBlueprint is flexible and can be scaled to fit the needs of the system.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/23_50.png)
 
 # References
 
