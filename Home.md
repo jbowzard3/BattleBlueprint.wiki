@@ -23,7 +23,7 @@ Many SWAT and military operations face challenges in unknown or poorly informed 
 
 The "BattleBlueprint" is a navigation device for high-stakes law enforcement missions.​
 
-![](https://i.postimg.cc/YCPNj15m/Intro.png)
+![](https://i.postimg.cc/cLP5j7zM/Intro.png)
 
 Its base structure is a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
 
@@ -38,7 +38,7 @@ The primary objective of the "BattleBlueprint" project is to develop a low-cost 
 
 Implementation of this product will reduce stress and the need for in-person real-time adaptation. Its affordable build and low learning curve increase the market potential and end-user population size, encouraging widespread installation.​ The stakeholder diagram below highlights the possible end-users for the BattleBlueprint depending on the needs and resources available.
 
-![](https://i.postimg.cc/vBdTDB3s/3.png)
+![](https://i.postimg.cc/Jhxydx6G/3.png)
 
 Additional design specifications were defined to accurately produce a robust physical control interface with active monitoring software.
 
@@ -60,7 +60,7 @@ The BattleBlueprint can be broken down into three primary subsystems: software, 
 
 **Software:** This system is responsible for consistently monitoring the LIDAR measurements to ensure valid data portrayed by the modeling software. An open-sourced software known as Google Cartographer will be assume this responsibility. As seen in the outlined software architecture diagram below, the Raspberry Pi microcontroller and RPLidar will communicate through the robot operating system (ROS Melodic) and configuration files to produce interpretable distance values that the cartographer packages can process.  
 
-![](https://i.postimg.cc/tg67XPdk/6.png)
+![](https://i.postimg.cc/jdD1Xdq7/6.png)
 
 Using visualization libraries such as RViz, the ROS can launch executables that process the raw LIDAR data according to the user defined configuration. Variables that noticeably change the accuracy and speed of 2D map creation include sampling rate, range, and publishing period.
 
@@ -70,7 +70,7 @@ Using visualization libraries such as RViz, the ROS can launch executables that 
 
 **Mechanical:** The main purpose of the mechanical subsystem is to allow the drone to fly. The mechanical subsystem primarily consists of the plastic frame, the motors, and the propellers. The frame’s main purpose is to physically connect all elements and transfer lift from the propellers to the rest of the drone. The drone uses four motors, which pull power from the batteries and power subsystem. By controlling the speed of each propeller individually, one can control the drone’s movement in the three linear and three rotational directions.
 
-![](https://i.postimg.cc/026vRv0d/9.png)
+![](https://i.postimg.cc/4xfR1RMk/9.png)
 
 # Methods
 
@@ -89,7 +89,7 @@ The custom PCB will supply the Raspberry Pi power while onboard the drone. The P
 ### **Software:**
 This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​ The general installation flow is highlighted at a high level below and in more detail in the code appendix.
 
-![](https://i.postimg.cc/QxnM1S0S/13.png)
+![](https://i.postimg.cc/cLpMSdNP/13.png)
 
 One of the primary libraries for data visualization is RViz, which when paired with implementation-specific configuration files produced fluid, real-time depictions of the BattleBlueprint's surroundings. By utilizing SSH capabilities, there is no need for data transmission from the drone-mounted Raspberry Pi as the cartographer software can be accessed locally on a laptop terminal. ​
 
@@ -111,7 +111,7 @@ After full integration testing:
 
 When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
 
-![](https://i.postimg.cc/6QC5sKw1/16.png)
+![](https://i.postimg.cc/52ybVMm5/16.png)
 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, a summarized view including the following is combined into a tri-view interface:
   1. A third person perspective of the drone​
@@ -130,7 +130,7 @@ Regarding the design specs, the drone project met most constraints except for lo
 
 Regarding the software, there was an inability to convert the 2D rendering into a 3D depiction. Due to time constraints and inexperience with the robotic operating system, implementing a 3D visual from a bi-directional LIDAR was unattainable. Moving forward, either a dedicated tri-dimensional software or a combination of an IMU with more complicated SLAM libraries must be used. Additionally, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the LIDAR "sees" in 360 degrees and up to 12 meters. When the field of view surpasses that 12 meters, the laptop displays the new surroundings while forgetting the previous. An example of a possible 3D visual is seen below:
 
-![](https://i.postimg.cc/Z5GKDnkd/22.jpg)
+![](https://i.postimg.cc/Hnm8ZLX9/22.jpg)
 
 Additionally, creating a modular LIDAR system that could be attached to other devices, not just a drone is within reach. The designed mounting frame that holds all hardware components for the BattleBlueprint is flexible and can be scaled to fit the needs of the system.
 
