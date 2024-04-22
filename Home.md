@@ -98,11 +98,11 @@ The on-drone system (Raspberry Pi and RPLidar) requires explicitly defining the 
 # Results
 After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below is a link to a sample trial conducted in a team member's frat house.
 
-[![Sample Laser Scan](hhttps://i.postimg.cc/59gyNfzh/14.png)](https://youtu.be/KVDUdjTgoBk)
+[![Sample Laser Scan](https://i.postimg.cc/59gyNfzh/14.png)](https://youtu.be/KVDUdjTgoBk)
 
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/24_1_99.jpg)
+![](https://i.postimg.cc/8cXTdPBs/24.jpg)
 
 After full integration testing:
 
