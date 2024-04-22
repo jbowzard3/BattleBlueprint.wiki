@@ -215,6 +215,7 @@ There is limited RAM on the Raspberry Pi so for the previous build step it may b
     source ~/catkin_ws/install_isolated/setup.bash
 
 **RPLidar Packages**
+
 We need to add the RPLidar specific packages so that the Cartographer knows the default configurations and nodes to analyze.
 
     // Clone RPLidar repo
