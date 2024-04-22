@@ -156,6 +156,142 @@ This version of the Robot Operating System is the only one compatible with Ubunt
     // Update packages
     sudo apt update
 
+    // Install full version
+    sudo apt install ros-melodic-desktop-full
 
+    // Initialize rosdep
+    sudo rosdep init
+    rosdep update
 
+    // Setup & source environment
+    echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
+    source ~/.bashrc
 
+    // Ensure all dependencies are installed
+    sudo apt install python-rosinstall python-rosinstall-generator python-wstool build-essential
+
+**Google Cartographer:**
+
+    // Install dependencies
+    sudo apt-get update
+    sudo apt-get install -y \
+      cmake \
+      g++ \
+      git \
+      google-mock \
+      libboost-all-dev \
+      libcairo2-dev \
+      libeigen3-dev \
+      libgflags-dev \
+      libgoogle-glog-dev \
+      liblua5.2-dev \
+      libprotobuf-dev \
+      libsuitesparse-dev \
+      ninja-build \
+      protobuf-compiler \
+      python-sphinx
+
+    // Make the directory and clone project
+    mkdir -p ~/catkin_ws/src
+    cd ~/catkin_ws/src
+    git clone https://github.com/cartographer-project/cartographer.git
+
+    // Install ROS Melodic dependencies
+    sudo rosdep init
+    rosdep update
+    rosdep install --from-paths . --ignore-src --rosdistro=${melodic} -y
+
+    // Build the cartographer
+    cd ~/catkin_ws
+    catkin_make_isolated --install --use-ninja
+
+There is limited RAM on the Raspberry Pi so for the previous build step it may be necessary to specify -j1 to the end of the command to stop parallelization of tasking.
+
+    // Build the cartographer
+    cd ~/catkin_ws
+    catkin_make_isolated --install --use-ninja -j1
+
+    // Source setup file
+    source ~/catkin_ws/install_isolated/setup.bash
+
+**RPLidar Packages**
+We need to add the RPLidar specific packages so that the Cartographer knows the default configurations and nodes to analyze.
+
+    // Clone RPLidar repo
+    cd ~/catkin_ws/src
+    git clone https://github.com/robopeak/rplidar_ros.git
+
+    // Build new package (just new, not rebuilding)
+    cd ~/catkin_ws
+    catkin_make_isolated --pkg rplidar_ros
+
+For a weird reason, the cartographer looks to the "devel" folder when running rplidar launch files. However, the previous steps make only a devel_isolated folder. Therefore, we need to run:
+
+    catkin_make
+
+This will throw an error during build but will still make the folder and prevent errors later on.
+
+The last step before running the modeling software is to define the Pi as the master of the system and the laptop the slave. To do so the bashrc file on both must be edited:
+
+**Pi:**
+
+    // access the bashrc file
+    vim ~/.bashrc
+
+    // Add the following at the bottom 
+    source /opt/ros/melodic/setup.bash
+    export ROS_MASTER_URI=http://<PI_IP>:11311/
+    export ROS_IP=<PI_IP>
+    export ROS_HOSTNAME=<PI_IP>
+
+    // To save and exit click esc -> :wq
+
+**VM:**
+
+    // access the bashrc file
+    vim ~/.bashrc
+
+    // Add the following at the bottom 
+    source /opt/ros/melodic/setup.bash
+    export ROS_MASTER_URI=http://<PI_IP>:11311/
+    export ROS_IP=<VM_IP>
+    export ROS_HOSTNAME=<VM_IP>
+
+    // To save and exit click esc -> :wq
+
+Remember to do all of the above on both the laptop VM and Raspberry Pi. The following steps are for running the Google cartographer and displaying the 2D map. Ensure the Pi is powered on with enough current and voltage and is powering the LIDAR.
+
+First, SSH from the VM into the Raspberry Pi (likely need both to be on the same network). A total of five terminals will be needed:
+
+**Terminal 1 (SSHed into PI)**
+
+    // run roscore
+    roscore
+
+**Terminal 2 (SSHed into PI)**
+
+    // define port to monitor data
+    sudo chmod 666 /dev/ttyUSB0
+
+    // run launch file (may have to do multiple times if power is not great enough)
+    roslaunch rplidar_ros rplidar.launch 
+
+**Terminal 3 (SSHed into PI)**
+
+    // set the laser
+    rosrun tf static_transform_publisher 0 0 0 0 0 0 1 map laser 10
+
+**Terminal 4 (Just VM terminal)**
+
+    // set frame
+    rosrun tf static_transform_publisher 0 0 0 0 0 0 1 map my_frame 10
+
+**Terminal 5 (Just VM terminal)**
+
+    // source setup
+    source devel_isolated/setup.bash
+
+    // run rviz
+    rviz
+
+The RViz GUI should pop up. Next click "Add" in the bottom left and scroll to select "LaserScan." In the left pane expand the new LaserScan and under topic enter "/scan"; this links the real-time distance data to the software. Then you will see red 2D mapping data displayed. The line weighting can be changed to be thicker as well.
