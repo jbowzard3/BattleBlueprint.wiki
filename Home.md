@@ -106,18 +106,17 @@ The final prototype of the BattleBlueprint is seen below, the blue piece being t
 
 After full integration testing:
 
-    * The custom PCB connected to the battery and effectively regulated 22V to 5V for the Raspberry Pi.
-    * Maximum capacity was achieved, and in-air control was maintained.
+  * The custom PCB connected to the battery and effectively regulated 22V to 5V for the Raspberry Pi.
+  * Maximum capacity was achieved, and in-air control was maintained.
 
 When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
 
 ![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/16_1_16.png)
 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, a summarized view including the following is combined into a tri-view interface:
-​
-  1. A third person perspective of the drone​
-  2. Live first-person video footage​
-  3. Real-time 2D laser scan floor plan​
+  1. A third person perspective of the drone​
+  2. Live first-person video footage​
+  3. Real-time 2D laser scan floor plan​
 
 ![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/17_99.png)
 
