@@ -10,6 +10,7 @@
   * [Conclusion](#conclusion)
   * [Future Work](#future-work)
   * [References](#references)
+  * [Code Appendix](#code-appendix)
 
 # Introduction
 
@@ -134,6 +135,27 @@ As one of the original objectives was a 3D rendering of the surroundings, the ne
 
 # References
 
-https://google-cartographer-ros.readthedocs.io/en/latest/index.html
+Since the primary functionality of the BattleBlueprint relied heavily on existing open-source software, many of the Google Cartographer documentation pages were frequently utilized: https://google-cartographer-ros.readthedocs.io/en/latest/index.html
 
- https://medium.com/robotics-weekends/2d-mapping-using-google-cartographer-and-rplidar-with-raspberry-pi-a94ce11e44c5
+Similar projects were also referenced to gauge how complex the BattleBlueprint could be given the three-month time constraint:
+https://medium.com/robotics-weekends/2d-mapping-using-google-cartographer-and-rplidar-with-raspberry-pi-a94ce11e44c5
+
+# Code Appendix
+
+This section is a detailed step by step walkthrough of the software code and progression. The first step is to obtain a Raspberry Pi 3 or 4 and flash a microSD card with an Ubuntu 18.04 image. Set up the wifi via mobile hotspot or secure LAN network. All of the following installation steps must be done on both the Pi and local machine (VM Ubuntu 18.04).
+
+**ROS Melodic:**
+This version of the Robot Operating System is the only one compatible with Ubuntu 18.04. Other iterations must be used for different Ubuntu versions.
+
+    // Setup sources.list
+    sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+
+    // Setup Keys
+    sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+
+    // Update packages
+    sudo apt update
+
+
+
+
