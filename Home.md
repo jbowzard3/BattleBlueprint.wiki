@@ -121,9 +121,11 @@ In efforts to provide substantial supporting evidence towards the outlined use c
 
 ![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/17_99.png)
 
+The full project walkthrough and demo video can be found at: ![BattleBlueprint Demo](https://youtu.be/7OjaVzg-PlE?si=PS0C8QM36QA08Xyo)
+
 # Conclusion
 
-The lidar can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
+The LIDAR can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
 
 Regarding the design specs, the drone project met most constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
 
