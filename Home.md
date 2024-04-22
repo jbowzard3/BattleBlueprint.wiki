@@ -102,7 +102,7 @@ After concluding the build phase, each sub-system was tested individually before
 
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/15_1_83.jpg)
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/24_1_99.jpg)
 
 After full integration testing:
 
