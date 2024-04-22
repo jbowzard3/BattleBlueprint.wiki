@@ -47,17 +47,34 @@ Additional design specifications were defined to accurately produce a robust phy
 Three primary constraints to be considered are:​
 
    1. Interoperability with existing police technical architecture.​
-   2. Visualization must be accessible on both Windows and Mac.​
-   3. The collected LIDAR and video data must be secure and follow privacy laws.
+   2. Visualization must be accessible on both Windows and Mac.​
+   3. The collected LIDAR and video data must be secure and follow privacy laws.
+
+Finally, the BattleBlueprint must meet all requirements desired by the end-user.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/5_1_75.png)
 
 # Materials
-Atop the drone chassis itself rests a webcam transmitting real-time footage, a power supply battery, a Raspberry Pi 3, a 360 LIDAR sensor, and a custom PCB all secured through a 3-D printed mount. 
 
+The BattleBlueprint can be broken down into three primary subsystems: software, mechanical, and electrical. ​
 
+**Software:** This system is responsible for consistently monitoring the LIDAR measurements to ensure valid data portrayed by the modeling software. An open-sourced software known as Google Cartographer will be assume this responsibility. As seen in the outlined software architecture diagram below, the Raspberry Pi microcontroller and RPLidar will communicate through the robot operating system (ROS Melodic) and configuration files to produce interpretable distance values that the cartographer packages can process.  
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/6_2_99.png)
+
+Using visualization libraries such as RViz, the ROS can launch executables that process the raw LIDAR data according to the user defined configuration. Variables that noticeably change the accuracy and speed of 2D map creation include sampling rate, range, and publishing period.
+
+**Electrical:** The system's electronics are critical to the control and operation of the drone and ensuring long-range data communications. The electronics on the drone will consist of a power PCB to regulate the supply voltages for the digital electronics and an embedded microcontroller (MCU), Raspberry Pi 3B, to interface with the LIDAR sensor.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/7_1_99.jpg)
+
+**Mechanical:** The main purpose of the mechanical subsystem is to allow the drone to fly. The mechanical subsystem primarily consists of the plastic frame, the motors, and the propellers. The frame’s main purpose is to physically connect all elements and transfer lift from the propellers to the rest of the drone. The drone uses four motors, which pull power from the batteries and power subsystem. By controlling the speed of each propeller individually, one can control the drone’s movement in the three linear and three rotational directions.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/8_1_25.png)
 
 # Methods
 
-The BattleBlueprint can be broken down into three primary subsystems: software, mechanical, and electrical. ​
+
 
 Mechanical: All individual hardware components mentioned above were modularized and tested independently before full system assembly.​
 
