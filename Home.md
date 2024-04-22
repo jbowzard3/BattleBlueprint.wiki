@@ -109,17 +109,6 @@ When technically compared to the initial design specifications, most categories 
 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
 
-After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below are two screenshots of a trial run within a dorm room:​
-
-image
-Isolated electrical sub-system testing yielded promising results. The custom PCB successfully connected to the battery and accurately regulated the 22V to 5V for the Raspberry Pi. The 3D-printed mechanical housing for the on-drone components was also verified along with stationary balance tests. As mentioned in the methodology, flight testing was conducted gradually by slowly adding hardware to the drone's load. Eventually, the maximum capacity was reached, and in-air control was maintained for over five minutes.​
-
-The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
-
-When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
-
-In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
-
 # Conclusion
 
 The lidar can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
