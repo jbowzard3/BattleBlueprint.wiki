@@ -96,13 +96,9 @@ One of the primary libraries for data visualization is RViz, which when paired w
 The on-drone system (Raspberry Pi and RPLidar) requires explicitly defining the master and slave device so that the measurement data is processed correctly. Without this instantiation, the ROS on the Pi would not know the larger scope relationship and an error would be thrown upon RViz launch.​
 
 # Results
-After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below are two screenshots of a trial run within a dorm room:​
+After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below is a link to a sample trial conducted in a team member's frat house.
 
-
-
-
-<img width="539" alt="image" src="https://github.com/jbowzard3/BattleBlueprint/assets/161383457/39d9f559-8fc7-4a82-a74e-7579324bd64c">
-
+[![Sample Laser Scan](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/14_1_99.png)](https://youtu.be/KVDUdjTgoBk)
 
 
 Isolated electrical sub-system testing yielded promising results. The custom PCB successfully connected to the battery and accurately regulated the 22V to 5V for the Raspberry Pi. The 3D-printed mechanical housing for the on-drone components was also verified along with stationary balance tests. As mentioned in the methodology, flight testing was conducted gradually by slowly adding hardware to the drone's load. Eventually, the maximum capacity was reached, and in-air control was maintained for over five minutes.​
