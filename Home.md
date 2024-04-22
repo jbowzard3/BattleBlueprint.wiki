@@ -74,12 +74,12 @@ Using visualization libraries such as RViz, the ROS can launch executables that 
 
 # Methods
 
+Using the aforementioned materials, each subsystem was built modularly and tested individually prior to full system integration.
 
+### **Mechanical:** 
+The main focus when testing this sub-system was maintaining balance during flight. The flight test progressed incrementally, adding components after each successful navigation to the overall mounted structure to easily diagnose the bottleneck.​ An intermediate trial with all but the LIDAR attached can be viewed below:
 
-Mechanical: All individual hardware components mentioned above were modularized and tested independently before full system assembly.​
-
-
-The main focus when testing this sub-system was maintaining balance during flight. The Flight test progressed incrementally, adding components after each successful navigation to the overall mounted structure to easily diagnose the bottleneck.​
+[![Intermediate Trial](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/10_1_99.png)](https://youtube.com/shorts/SQF-WRPYxxY?feature=share) 
 
 Electrical: The system's electronics are critical to the control and operation of the BattleBlueprint and ensuring long-range data communication. They consist of a power PCB to regulate the supply voltages for digital electronics and an embedded microcontroller (MCU), Raspberry Pi 3, to interface with the LIDAR sensor.​
 
