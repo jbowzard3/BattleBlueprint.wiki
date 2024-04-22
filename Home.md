@@ -23,7 +23,7 @@ Many SWAT and military operations face challenges in unknown or poorly informed 
 
 The "BattleBlueprint" is a navigation device for high-stakes law enforcement missions.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/Intro_1_25.png)
+![](https://i.postimg.cc/YCPNj15m/Intro.png)
 
 Its base structure is a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
 
@@ -34,15 +34,15 @@ This product fills the need for an intuitive, low-cost alternative to highly adv
 
 The primary objective of the "BattleBlueprint" project is to develop a low-cost mapping device tailored for critical missions, particularly in scenarios where virtual scouting would prove beneficial. By combining Google Cartographer open-source software with a 360 LIDAR sensor on a tactical stealth drone, the system aims to provide real-time 2D models of building interiors, enhancing cognitive understanding and pattern recognition for law enforcement agencies. The system will include inputs and outputs consisting of the RPLidar, drone controller, live camera feed, and simulation views as outputs. 
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/2_75.png)
+![](https://i.postimg.cc/28jq41mj/2.png)
 
 Implementation of this product will reduce stress and the need for in-person real-time adaptation. Its affordable build and low learning curve increase the market potential and end-user population size, encouraging widespread installation.​ The stakeholder diagram below highlights the possible end-users for the BattleBlueprint depending on the needs and resources available.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/3_50.png)
+![](https://i.postimg.cc/vBdTDB3s/3.png)
 
 Additional design specifications were defined to accurately produce a robust physical control interface with active monitoring software.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/4_3_75.png)
+![](https://i.postimg.cc/sX9XWrNZ/4.png)
 
 Three primary constraints to be considered are:​
 
@@ -52,7 +52,7 @@ Three primary constraints to be considered are:​
 
 Finally, the BattleBlueprint must meet all requirements desired by the end-user.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/5_1_75.png)
+![](https://i.postimg.cc/WzN46HBY/5.png)
 
 # Materials
 
@@ -60,17 +60,17 @@ The BattleBlueprint can be broken down into three primary subsystems: software, 
 
 **Software:** This system is responsible for consistently monitoring the LIDAR measurements to ensure valid data portrayed by the modeling software. An open-sourced software known as Google Cartographer will be assume this responsibility. As seen in the outlined software architecture diagram below, the Raspberry Pi microcontroller and RPLidar will communicate through the robot operating system (ROS Melodic) and configuration files to produce interpretable distance values that the cartographer packages can process.  
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/6_2_99.png)
+![](https://i.postimg.cc/tg67XPdk/6.png)
 
 Using visualization libraries such as RViz, the ROS can launch executables that process the raw LIDAR data according to the user defined configuration. Variables that noticeably change the accuracy and speed of 2D map creation include sampling rate, range, and publishing period.
 
 **Electrical:** The system's electronics are critical to the control and operation of the drone and ensuring long-range data communications. The electronics on the drone will consist of a power PCB to regulate the supply voltages for the digital electronics and an embedded microcontroller (MCU), Raspberry Pi 3B, to interface with the LIDAR sensor.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/7_1_99.jpg)
+![](https://i.postimg.cc/FH77Bw72/7.jpg)
 
 **Mechanical:** The main purpose of the mechanical subsystem is to allow the drone to fly. The mechanical subsystem primarily consists of the plastic frame, the motors, and the propellers. The frame’s main purpose is to physically connect all elements and transfer lift from the propellers to the rest of the drone. The drone uses four motors, which pull power from the batteries and power subsystem. By controlling the speed of each propeller individually, one can control the drone’s movement in the three linear and three rotational directions.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/9_1_17.png)
+![](https://i.postimg.cc/026vRv0d/9.png)
 
 # Methods
 
@@ -79,17 +79,17 @@ Using the aforementioned materials, each subsystem was built modularly and teste
 ### **Mechanical:** 
 The main focus when testing this sub-system was maintaining balance during flight. The flight test progressed incrementally, adding components after each successful navigation to the overall mounted structure to easily diagnose the bottleneck.​ An intermediate trial with all but the LIDAR attached can be viewed below:
 
-[![Intermediate Trial](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/10_1_99.png)](https://youtube.com/shorts/SQF-WRPYxxY?feature=share) 
+[![Intermediate Trial](https://i.postimg.cc/154mmwsF/10.png)](https://youtube.com/shorts/SQF-WRPYxxY?feature=share) 
 
 ### **Electrical:** 
 The custom PCB will supply the Raspberry Pi power while onboard the drone. The Pi will then power the LIDAR and read its measurements. To simplify the system, the software installed on the Raspberry Pi will be displayed via SSH on a local machine for ease of monitoring. This parallels the highlighted use case since law enforcement would want to observe surroundings virtually.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/12_1_88.png)
+![](https://i.postimg.cc/kX542LFB/12.png)
 
 ### **Software:**
 This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​ The general installation flow is highlighted at a high level below and in more detail in the code appendix.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/13_3_15.png)
+![](https://i.postimg.cc/QxnM1S0S/13.png)
 
 One of the primary libraries for data visualization is RViz, which when paired with implementation-specific configuration files produced fluid, real-time depictions of the BattleBlueprint's surroundings. By utilizing SSH capabilities, there is no need for data transmission from the drone-mounted Raspberry Pi as the cartographer software can be accessed locally on a laptop terminal. ​
 
@@ -98,7 +98,7 @@ The on-drone system (Raspberry Pi and RPLidar) requires explicitly defining the 
 # Results
 After concluding the build phase, each sub-system was tested individually before full product integration. On the software end, the Raspberry Pi 3B and the local machine (laptop) communicate with each other by assigning the Pi as the master of the system. When connected with the LIDAR, the Pi receives data from the BattleBlueprint's surroundings. However, this data comes in the form of raw distance measurements and thus must be converted by the cartographer software at runtime to laser scans. These scans are then plotted in a manner that accurately depicts the current environment. Below is a link to a sample trial conducted in a team member's frat house.
 
-[![Sample Laser Scan](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/14_1_99.png)](https://youtu.be/KVDUdjTgoBk)
+[![Sample Laser Scan](hhttps://i.postimg.cc/59gyNfzh/14.png)](https://youtu.be/KVDUdjTgoBk)
 
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
@@ -111,14 +111,14 @@ After full integration testing:
 
 When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/16_1_16.png)
+![](https://i.postimg.cc/6QC5sKw1/16.png)
 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, a summarized view including the following is combined into a tri-view interface:
   1. A third person perspective of the drone​
   2. Live first-person video footage​
   3. Real-time 2D laser scan floor plan​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/17_99.png)
+![](https://i.postimg.cc/wvVqvk1X/17.png)
 
 The full project walkthrough and demo video can be found at: [BattleBlueprint Demo](https://youtu.be/7OjaVzg-PlE?si=PS0C8QM36QA08Xyo)
 
@@ -130,11 +130,11 @@ Regarding the design specs, the drone project met most constraints except for lo
 
 Regarding the software, there was an inability to convert the 2D rendering into a 3D depiction. Due to time constraints and inexperience with the robotic operating system, implementing a 3D visual from a bi-directional LIDAR was unattainable. Moving forward, either a dedicated tri-dimensional software or a combination of an IMU with more complicated SLAM libraries must be used. Additionally, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the LIDAR "sees" in 360 degrees and up to 12 meters. When the field of view surpasses that 12 meters, the laptop displays the new surroundings while forgetting the previous. An example of a possible 3D visual is seen below:
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/22_50.jpg)
+![](https://i.postimg.cc/Z5GKDnkd/22.jpg)
 
 Additionally, creating a modular LIDAR system that could be attached to other devices, not just a drone is within reach. The designed mounting frame that holds all hardware components for the BattleBlueprint is flexible and can be scaled to fit the needs of the system.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/23_50.png)
+![](https://i.postimg.cc/C5xFff8W/23.png)
 
 # References
 
