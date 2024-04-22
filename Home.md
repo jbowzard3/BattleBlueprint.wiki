@@ -15,6 +15,7 @@
 
 The "BattleBlueprint" is a navigation device for high-stakes law enforcement missions.​
 
+![](https://i.ibb.co/yV3KP3k/Intro.png)
 ​
 It features a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
 
