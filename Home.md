@@ -70,7 +70,7 @@ Using visualization libraries such as RViz, the ROS can launch executables that 
 
 **Mechanical:** The main purpose of the mechanical subsystem is to allow the drone to fly. The mechanical subsystem primarily consists of the plastic frame, the motors, and the propellers. The frame’s main purpose is to physically connect all elements and transfer lift from the propellers to the rest of the drone. The drone uses four motors, which pull power from the batteries and power subsystem. By controlling the speed of each propeller individually, one can control the drone’s movement in the three linear and three rotational directions.
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/8_1_25.png)
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/9_1_17.png)
 
 # Methods
 
@@ -81,10 +81,8 @@ The main focus when testing this sub-system was maintaining balance during fligh
 
 [![Intermediate Trial](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/10_1_99.png)](https://youtube.com/shorts/SQF-WRPYxxY?feature=share) 
 
-Electrical: The system's electronics are critical to the control and operation of the BattleBlueprint and ensuring long-range data communication. They consist of a power PCB to regulate the supply voltages for digital electronics and an embedded microcontroller (MCU), Raspberry Pi 3, to interface with the LIDAR sensor.​
-
-
-The software installed on the Raspberry Pi will be displayed via SSH on a local machine for ease of monitoring. This parallels the highlighted use case since law enforcement would want to observe surroundings virtually.​
+### **Electrical:** 
+The custom PCB will supply the Raspberry Pi power while onboard the drone. The Pi will then power the LIDAR and read its measurements. To simplify the system, the software installed on the Raspberry Pi will be displayed via SSH on a local machine for ease of monitoring. This parallels the highlighted use case since law enforcement would want to observe surroundings virtually.​
 
 Software:  This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​
 
@@ -112,11 +110,9 @@ When technically compared to the initial design specifications, most categories 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
 
 # Conclusion
-The lidar can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
+As far as the design specs, the drone project met most of the constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
 
-Regarding the design specs, the drone project met most constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
-
-Regarding the software, there was an inability to convert the 2D rendering into a 3D one. Due to time constraints and inexperience with the robotic operating system, there was no 3D mapping especially when given a 2D lidar. Moreover, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the lidar sees in 360 degrees and up to 12 meters. When the lidar goes past that 12 meters, the laptop displays the new surroundings while forgetting the previous
+In regards to the software, there was a inability to convert the 2D rendering into a 3D one
 
 # Future Work
 As one of the original objectives was a 3D rendering of the surroundings, the next step will be converting the data that the lidar picks into a 3D rendering. Moreover, since the mapping, in this case, is mostly a live rendering of the surroundings, it will be better to get the cartographer to take those renderings and form a map that pieces them together.
