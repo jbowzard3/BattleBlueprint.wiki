@@ -112,9 +112,11 @@ When technically compared to the initial design specifications, most categories 
 In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
 
 # Conclusion
-As far as the design specs, the drone project met most of the constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
+The lidar can obtain real-time information of its surroundings and use that data as laser scans. Moreover, it can detect people and objects and display such as red dots capable of movement. The mapping can interact with unknown terrain and is easy to use which gives weight to its accessibility.
 
-In regards to the software, there was a inability to convert the 2D rendering into a 3D one
+Regarding the design specs, the drone project met most constraints instead of the sound output. Originally, it was supposed to be less than 60 decibels, but the output ended up at around 75 decibels. Instead of buying a stealthier drone, a louder drone was bought to save costs.
+
+Regarding the software, there was an inability to convert the 2D rendering into a 3D one. Due to time constraints and inexperience with the robotic operating system, there was no 3D mapping especially when given a 2D lidar. Moreover, the map itself seems to reset when the surroundings change rather than keeping track of everything in the area. The map is based on what the lidar sees in 360 degrees and up to 12 meters. When the lidar goes past that 12 meters, the laptop displays the new surroundings while forgetting the previous
 
 # Future Work
 As one of the original objectives was a 3D rendering of the surroundings, the next step will be converting the data that the lidar picks into a 3D rendering. Moreover, since the mapping, in this case, is mostly a live rendering of the surroundings, it will be better to get the cartographer to take those renderings and form a map that pieces them together.
