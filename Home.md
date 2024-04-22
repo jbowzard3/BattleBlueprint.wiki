@@ -121,7 +121,7 @@ In efforts to provide substantial supporting evidence towards the outlined use c
 
 ![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/17_99.png)
 
-The full project walkthrough and demo video can be found at: ![BattleBlueprint Demo](https://youtu.be/7OjaVzg-PlE?si=PS0C8QM36QA08Xyo)
+The full project walkthrough and demo video can be found at: [BattleBlueprint Demo](https://youtu.be/7OjaVzg-PlE?si=PS0C8QM36QA08Xyo)
 
 # Conclusion
 
