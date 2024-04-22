@@ -100,15 +100,26 @@ After concluding the build phase, each sub-system was tested individually before
 
 [![Sample Laser Scan](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/14_1_99.png)](https://youtu.be/KVDUdjTgoBk)
 
-
-Isolated electrical sub-system testing yielded promising results. The custom PCB successfully connected to the battery and accurately regulated the 22V to 5V for the Raspberry Pi. The 3D-printed mechanical housing for the on-drone components was also verified along with stationary balance tests. As mentioned in the methodology, flight testing was conducted gradually by slowly adding hardware to the drone's load. Eventually, the maximum capacity was reached, and in-air control was maintained for over five minutes.​
-
 The final prototype of the BattleBlueprint is seen below, the blue piece being the mount that centralizes the drone's center of gravity.​
 
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/15_1_83.jpg)
+
+After full integration testing:
+
+    * The custom PCB connected to the battery and effectively regulated 22V to 5V for the Raspberry Pi.
+    * Maximum capacity was achieved, and in-air control was maintained.
 
 When technically compared to the initial design specifications, most categories were satisfied except for the sound output. A value of less than 60 decibels was an ambitious goal, especially with the use of a commercial racing drone. In the long term, with larger funding, a stealthier model with built-in noise suppression could be a viable avenue to pursue.​
 
-In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, below is a summary view of unknown terrain navigation and the end-user view:​
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/16_1_16.png)
+
+In efforts to provide substantial supporting evidence towards the outlined use cases in the objective, a summarized view including the following is combined into a tri-view interface:
+​
+  1. A third person perspective of the drone​
+  2. Live first-person video footage​
+  3. Real-time 2D laser scan floor plan​
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/17_99.png)
 
 # Conclusion
 
