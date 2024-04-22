@@ -84,7 +84,11 @@ The main focus when testing this sub-system was maintaining balance during fligh
 ### **Electrical:** 
 The custom PCB will supply the Raspberry Pi power while onboard the drone. The Pi will then power the LIDAR and read its measurements. To simplify the system, the software installed on the Raspberry Pi will be displayed via SSH on a local machine for ease of monitoring. This parallels the highlighted use case since law enforcement would want to observe surroundings virtually.​
 
-Software:  This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/12_1_88.png)
+
+### **Software:**  This portion of the project was by far the most rigorous and demanding. Google Cartographer, an open-source mapping software was chosen as the modeling platform to view the 2D floorplan. A prerequisite to its installation is the incorporation of the Robot Operating System (ROS Melodic). The interfacing between these two networks allows efficient communication between the Raspberry Pi and the RPLidar, accurately relaying the distance values to the map display.​ The general installation flow is highlighted at a high level below and in more detail in the code appendix.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/13_2_27.png)
 
 One of the primary libraries for data visualization is RViz, which when paired with implementation-specific configuration files produced fluid, real-time depictions of the BattleBlueprint's surroundings. By utilizing SSH capabilities, there is no need for data transmission from the drone-mounted Raspberry Pi as the cartographer software can be accessed locally on a laptop terminal. ​
 
