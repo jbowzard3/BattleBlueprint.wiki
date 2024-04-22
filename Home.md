@@ -298,4 +298,5 @@ First, SSH from the VM into the Raspberry Pi (likely need both to be on the same
     // run rviz
     rviz
 
+
 The RViz GUI should pop up. Next click "Add" in the bottom left and scroll to select "LaserScan." In the left pane expand the new LaserScan and under topic enter "/scan"; this links the real-time distance data to the software. Then you will see red 2D mapping data displayed. The line weighting can be changed to be thicker as well.
