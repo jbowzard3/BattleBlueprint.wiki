@@ -13,11 +13,22 @@
 
 # Introduction
 
+### Problem
+
+Many SWAT and military operations face challenges in unknown or poorly informed environments, requiring extensive planning for success​. Additionally, delays in response time have led to loss of lives and mission failures. Cutting-edge systems like large unmanned robots and aerial drones exist but are costly and require additional logistical planning and training to fully maximize their benefits.
+
+**We aim to develop a product that can effectively gather and relay useful position data to lower scale law enforcement agencies at an affordable price.**
+
+### Proposed Solution
+
 The "BattleBlueprint" is a navigation device for high-stakes law enforcement missions.​
 
-![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/Intro_50.png)
-​
-It features a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/Intro_1_25.png)
+
+Its base structure is a tactical drone equipped with a 360 LIDAR sensor and live video feed, providing real-time 2D-floor plans of building interiors. By swiftly and non-intrusively gathering spatial data, it enhances situational awareness and operational effectiveness, enabling informed decision-making for tactical teams.
+
+This product fills the need for an intuitive, low-cost alternative to highly advanced military technology that typically requires additional resources, training, and logistical setup. An example of the product's application could be an active shooter situation. If an active shooter were to be in a building, it would be critical for the police on the scene to respond quickly and strategically. This product would enable real-time mapping of the active shooter environment while supplying supplementary camera footage to identify the hostile target. Once this information is recorded, the response team could immediately plan out their mission and take out the active shooter.  
+
 
 # Objective
 
