@@ -34,10 +34,17 @@ This product fills the need for an intuitive, low-cost alternative to highly adv
 
 The primary objective of the "BattleBlueprint" project is to develop a low-cost mapping device tailored for critical missions, particularly in scenarios where virtual scouting would prove beneficial. By combining Google Cartographer open-source software with a 360 LIDAR sensor on a tactical stealth drone, the system aims to provide real-time 2D models of building interiors, enhancing cognitive understanding and pattern recognition for law enforcement agencies. The system will include inputs and outputs consisting of the RPLidar, drone controller, live camera feed, and simulation views as outputs. 
 
-Implementation of this product will reduce stress and the need for in-person real-time adaptation. Its affordable build and low learning curve increase the market potential and end-user population size, encouraging widespread installation.​
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/2_75.png)
 
+Implementation of this product will reduce stress and the need for in-person real-time adaptation. Its affordable build and low learning curve increase the market potential and end-user population size, encouraging widespread installation.​ The stakeholder diagram below highlights the possible end-users for the BattleBlueprint depending on the needs and resources available.
 
-The basic engineering specifications defined are outlined above. Three primary constraints to be considered are:​
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/3_50.png)
+
+Additional design specifications were defined to accurately produce a robust physical control interface with active monitoring software.
+
+![](https://www.simpleimageresizer.com/_uploads/photos/1653ec84/4_3_75.png)
+
+Three primary constraints to be considered are:​
 
    1. Interoperability with existing police technical architecture.​
    2. Visualization must be accessible on both Windows and Mac.​
